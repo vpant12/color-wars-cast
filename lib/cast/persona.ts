@@ -11,4 +11,4 @@ export const COMMENTATOR_PERSONA = `TODO: write your commentator's personality h
 // The commentator's voice: one of Gemini's prebuilt voices, from VOICES in
 // lib/live/config.ts (for example "Puck", "Charon", "Fenrir" or "Orus").
 // You can change it any time.
-export const VOICE = "TODO: pick a voice";
+export const VOICE = "Charon";
